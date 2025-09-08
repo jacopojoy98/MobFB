@@ -1,0 +1,8 @@
+-----------dataset:./data/TMD_ch----------------
+enc_layer: 1 GeoGCN_layer: 2 lr: 0.001 weight_decay: 0.001 hidden_dim: 128 enc_ffn_hdim:1024
+epochs: 200 gcn_drop: 0.2 enc_drop: 0.3 enc_nhead: 1
+is_att: True geo_w: 1 tran_w: 0 batch: 1500 traj_max_len: 40
+early_patience: 20 lr_patience: 10 is_lightgcn: True is_sgc: True
+valid: Best epoch: 104 score: 188.2231 loss: 2.1058908
+test Acc@20: 0.5785 Acc@10: 0.5227 Acc@5: 0.4545 Acc@1: 0.2521 MRR: 0.344
+198.93sec

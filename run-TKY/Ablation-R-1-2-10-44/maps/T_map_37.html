@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a8c9889d3cd0d606f961597f7d4b5a59 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a8c9889d3cd0d606f961597f7d4b5a59" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a8c9889d3cd0d606f961597f7d4b5a59 = L.map(
+                "map_a8c9889d3cd0d606f961597f7d4b5a59",
+                {
+                    center: [43.716667, 10.4],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9bad5aa9bf7e4eb7fd8bc05aac5c0b42 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9bad5aa9bf7e4eb7fd8bc05aac5c0b42.addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_196f54a807fdb777facabc41769d0345 = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_c25fdc3dd65a57329944497f0c419276 = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_8f2187ed2308c8aba7cfef00dc370a78 = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_2ce4cc4ce1cead8ae541e54b28d022c5 = L.circleMarker(
+                [43.62645535666666, 10.865899823333333],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_f963dd0dfd64cf047d7800d064adf02a = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.62645535666666, 10.865899823333333]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_811e20d63fdae208fa7d321d0a2c350b = L.circleMarker(
+                [43.62645535666666, 10.865899823333333],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_a4b05b88b57fffa3aad619fd1f8a7773 = L.polyline(
+                [[43.62645535666666, 10.865899823333333], [43.62645535666666, 10.865899823333333]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_a2b2a1abf74e73d16c815bdf06be53bb = L.circleMarker(
+                [43.62645535666666, 10.865899823333333],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_c808f37b7ab3194cb046289566dfcda7 = L.polyline(
+                [[43.62645535666666, 10.865899823333333], [43.62645535666666, 10.865899823333333]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_65dd9affd66ebce3abd5ad9d63d2f772 = L.circleMarker(
+                [43.62645535666666, 10.865899823333333],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_30eb22f95708536b95b13900b1b414df = L.polyline(
+                [[43.62645535666666, 10.865899823333333], [43.62645535666666, 10.865899823333333]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_980fca6bf47913863a0768e50f2ddfc9 = L.circleMarker(
+                [43.62645535666666, 10.865899823333333],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_d8d09ff1af96cef35b7cdcf9666f31cd = L.polyline(
+                [[43.62645535666666, 10.865899823333333], [43.62645535666666, 10.865899823333333]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_26b316a7f1f27ab27bc31b9ae11d1277 = L.circleMarker(
+                [43.62645535666666, 10.865899823333333],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_c1244a03a2a243462486a75fdf6aec47 = L.polyline(
+                [[43.62645535666666, 10.865899823333333], [43.62645535666666, 10.865899823333333]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_cd54025c4af2cf031bac4258cb83f36c = L.circleMarker(
+                [43.62645535666666, 10.865899823333333],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_d487dc3c40b07021b2a6416e1a6e0a37 = L.polyline(
+                [[43.62645535666666, 10.865899823333333], [43.62645535666666, 10.865899823333333]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_1b1d5dc0afc80d559df548273f9a57b1 = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_e679505b3522ec485b0e75486af5bfe4 = L.polyline(
+                [[43.62645535666666, 10.865899823333333], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_e162a6908691563f687607d5c11a5a64 = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_435ffa994b32ea5507cdf402312aa8f3 = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_9127b979c3d5b3948dcda2e6b2855914 = L.circleMarker(
+                [43.71776620814174, 10.398452113900124],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_7fcf2cc059b4124b1073f20da0da1017 = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.71776620814174, 10.398452113900124]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_0347dafd05f4e15e531cf6b951ed09c3 = L.circleMarker(
+                [43.72284335161495, 10.39477216934188],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_a70907bee782a5ae2faadec0a981b015 = L.polyline(
+                [[43.71776620814174, 10.398452113900124], [43.72284335161495, 10.39477216934188]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_4ca6eab55fee90280032e1ecd0c676cf = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_e9960ae0b1bf930af4e1b0cb42f5db89 = L.polyline(
+                [[43.72284335161495, 10.39477216934188], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_2d29674098e32728938ab41c880699af = L.circleMarker(
+                [43.71778218959448, 10.401617612106762],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_b89617c164e69fd25785ecddd8168434 = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.71778218959448, 10.401617612106762]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_ae8f5abfe111cdc6b9e1ad04c2ade9ad = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_9705dadd9df7ac836875501bd9f2e9ec = L.polyline(
+                [[43.71778218959448, 10.401617612106762], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_6ad512863caf08199f8ee7a8b1b840e5 = L.circleMarker(
+                [43.7202228247495, 10.400164551684352],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_6d9fc352d09ba24b726de94239f7b49f = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.7202228247495, 10.400164551684352]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_d42b9ba3edb7a458480f033ae3e20598 = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_105a18d230c55b90fbec659d8dbc6c84 = L.polyline(
+                [[43.7202228247495, 10.400164551684352], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_16c4823116cad447dcd3b1c21f58bafc = L.circleMarker(
+                [43.7202228247495, 10.400164551684352],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_9cee155724df444b717cd62c1cfb0310 = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.7202228247495, 10.400164551684352]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_1290592c36679436fd5f2a5276661a9d = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_f0fdd6e19ec385e059b46bf0cf067370 = L.polyline(
+                [[43.7202228247495, 10.400164551684352], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_f61f5258e4689bf251dad7b4361ca7ac = L.circleMarker(
+                [43.69890153691231, 10.400195481908732],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_f3c91c94002f300c50f2d2a69210976f = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.69890153691231, 10.400195481908732]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_caff120ec15554e2f3cd24fcf4f1061a = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_77a4ca79c7c9d82ebc9123873c48017e = L.polyline(
+                [[43.69890153691231, 10.400195481908732], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_7f12358214362b6e7d8eb0bc3bd988f6 = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_67cf04f2f433b7973815f3bbb5ac6ca8 = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.72558332585426, 10.391406187607696]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var circle_marker_9ed3f586aa6f07c5983a72634c929304 = L.circleMarker(
+                [43.72265834639872, 10.396751201725069],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var poly_line_f2037af2341f297478fd72f832c8f5e6 = L.polyline(
+                [[43.72558332585426, 10.391406187607696], [43.72265834639872, 10.396751201725069]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var marker_7d683cec4155b63fc1a134d71aec415f = L.marker(
+                [43.72558332585426, 10.391406187607696],
+                {
+}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+            var icon_84590674fbcdfc41f60ded165324aa8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7ab25e96ae8ddc772ab5d4f0145cdc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9b72b6a158019a27ddf101ddeaed872 = $(`<div id="html_d9b72b6a158019a27ddf101ddeaed872" style="width: 100.0%; height: 100.0%;">guess</div>`)[0];
+                popup_e7ab25e96ae8ddc772ab5d4f0145cdc4.setContent(html_d9b72b6a158019a27ddf101ddeaed872);
+            
+        
+
+        marker_7d683cec4155b63fc1a134d71aec415f.bindPopup(popup_e7ab25e96ae8ddc772ab5d4f0145cdc4)
+        ;
+
+        
+    
+    
+                marker_7d683cec4155b63fc1a134d71aec415f.setIcon(icon_84590674fbcdfc41f60ded165324aa8f);
+            
+    
+            var circle_marker_574032eac59366053b7534792ebbef07 = L.circleMarker(
+                [43.72558332585426, 10.391406187607696],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_a8c9889d3cd0d606f961597f7d4b5a59);
+        
+    
+        var popup_38f258625b0f0000d2ef16792f1e9a09 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7d8c0ad5da65188d604a78079911bc1 = $(`<div id="html_c7d8c0ad5da65188d604a78079911bc1" style="width: 100.0%; height: 100.0%;">real</div>`)[0];
+                popup_38f258625b0f0000d2ef16792f1e9a09.setContent(html_c7d8c0ad5da65188d604a78079911bc1);
+            
+        
+
+        circle_marker_574032eac59366053b7534792ebbef07.bindPopup(popup_38f258625b0f0000d2ef16792f1e9a09)
+        ;
+
+        
+    
+</script>
+</html>

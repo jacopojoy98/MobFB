@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_92962d707aa43c92e1ef45602865a17b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_92962d707aa43c92e1ef45602865a17b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_92962d707aa43c92e1ef45602865a17b = L.map(
+                "map_92962d707aa43c92e1ef45602865a17b",
+                {
+                    center: [43.716667, 10.4],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2f034a4d24786b3c81b1da51f279656e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2f034a4d24786b3c81b1da51f279656e.addTo(map_92962d707aa43c92e1ef45602865a17b);
+        
+    
+            var circle_marker_c1e6cfce127cb63291b05db128c10aca = L.circleMarker(
+                [43.71699726796052, 10.400161588197149],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_92962d707aa43c92e1ef45602865a17b);
+        
+    
+            var marker_1c1394eb911f046e2ac39ca56bc54d5b = L.marker(
+                [43.7202228247495, 10.400164551684352],
+                {
+}
+            ).addTo(map_92962d707aa43c92e1ef45602865a17b);
+        
+    
+            var icon_84590674fbcdfc41f60ded165324aa8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30d76cef521df4b4e29544d00e45630f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c3d6ad957cb151fed72ed342d2e5da6 = $(`<div id="html_6c3d6ad957cb151fed72ed342d2e5da6" style="width: 100.0%; height: 100.0%;">guess</div>`)[0];
+                popup_30d76cef521df4b4e29544d00e45630f.setContent(html_6c3d6ad957cb151fed72ed342d2e5da6);
+            
+        
+
+        marker_1c1394eb911f046e2ac39ca56bc54d5b.bindPopup(popup_30d76cef521df4b4e29544d00e45630f)
+        ;
+
+        
+    
+    
+                marker_1c1394eb911f046e2ac39ca56bc54d5b.setIcon(icon_84590674fbcdfc41f60ded165324aa8f);
+            
+    
+            var circle_marker_c14bcdb28745255e0344daeb78e83b9a = L.circleMarker(
+                [43.724554233098665, 10.38992842237609],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_92962d707aa43c92e1ef45602865a17b);
+        
+    
+        var popup_8cbddda06d19e85b81ae86d38b5dfb8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ce1cf53a31ad9b1771f82f9099cc3112 = $(`<div id="html_ce1cf53a31ad9b1771f82f9099cc3112" style="width: 100.0%; height: 100.0%;">real</div>`)[0];
+                popup_8cbddda06d19e85b81ae86d38b5dfb8e.setContent(html_ce1cf53a31ad9b1771f82f9099cc3112);
+            
+        
+
+        circle_marker_c14bcdb28745255e0344daeb78e83b9a.bindPopup(popup_8cbddda06d19e85b81ae86d38b5dfb8e)
+        ;
+
+        
+    
+</script>
+</html>
